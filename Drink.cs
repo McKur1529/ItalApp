@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ItalApp
 {
-    internal class Drink
+    public partial class Drink
     {
     }
 }
